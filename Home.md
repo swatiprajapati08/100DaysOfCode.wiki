@@ -12,7 +12,10 @@
 
 **CODING HANDLES 🔢 **
 
-1. [GeeksForGeeks Handle](http://auth.geeksforgeeks.org/user/sassycoder/)
+ 1.  [GeeksForGeeks Handle](http://auth.geeksforgeeks.org/user/sassycoder/)
+ 2.  [LeetCode](https://leetcode.com/prajapatiswati4/)
+ 3.  [Codechef](https://www.codechef.com/users/swati08)
+ 4. [Hackerrank](https://www.hackerrank.com/swatiprajapati08)
 
 
 ![100daysofCode](https://blog.hyperiondev.com/wp-content/uploads/2018/11/Blog-100DaysOfCode.jpg)
